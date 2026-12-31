@@ -22,6 +22,12 @@
 
 ## Что нового
 
+### 0.4.8 — Быстрее
+
+- **Сайты открываются на полсекунды раньше.** Luna больше не ждёт перед переходом на другой сайт.
+- **Защита та же.** Реклама и слежка останавливаются до того, как заработает код страницы.
+- **У Luna есть [свой сайт](https://oxsink.github.io/Luna/).**
+
 ### 0.4.7 — Расширения
 
 - **Расширения из магазина Chrome.** Кнопка «Установить» работает прямо в Luna. [Подробнее](#расширения)
@@ -456,7 +462,8 @@ Luna сама узнаёт о новой версии. Она проверяет
 <!-- versions -->
 | Версия | Вышла | Главное | Установщик |
 | --- | --- | --- | --- |
-| [0.4.7](#luna) | 31.12.2026 | Расширения | [Luna-Setup.exe](https://github.com/OXSINK/Luna/releases/download/v0.4.7/Luna-Setup.exe) |
+| [0.4.8](#luna) | 31.12.2026 | Быстрее | [Luna-Setup.exe](https://github.com/OXSINK/Luna/releases/download/v0.4.8/Luna-Setup.exe) |
+| [0.4.7](archive/0.4.7/README.md) | 31.12.2026 | Расширения | [Luna-Setup.exe](https://github.com/OXSINK/Luna/releases/download/v0.4.7/Luna-Setup.exe) |
 | [0.4.6](archive/0.4.6/README.md) | 31.12.2026 | Luna под себя | [Luna-Setup.exe](https://github.com/OXSINK/Luna/releases/download/v0.4.6/Luna-Setup.exe) |
 | [0.4.5](archive/0.4.5/README.md) | 31.12.2026 | Свой движок и защита | [Luna-Setup.exe](https://github.com/OXSINK/Luna/releases/download/v0.4.5/Luna-Setup.exe) |
 | [0.4.4](archive/0.4.4/README.md) | 31.12.2026 | Профили | [Luna-Setup.exe](https://github.com/OXSINK/Luna/releases/download/v0.4.4/Luna-Setup.exe) |
